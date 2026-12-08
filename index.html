@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-aura-theme="aura-circle">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0B0E" id="theme-color-meta">
+  <title>Aura Relay — Remember what matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBdXJhIENpcmNsZSBCcmFuZCBNYXJrIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iYWMtY29yZS1nbG93IiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRjI0RTNFIiBzdG9wLW9wYWNpdHk9IjAuMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NiUiIHN0b3AtY29sb3I9IiM5QjVDRjYiIHN0b3Atb3BhY2l0eT0iMC4wNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwRTBFMTEiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICA8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMzYuMCIgZmlsbD0iIzBFMEUxMSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM2LjAiIGZpbGw9InVybCgjYWMtY29yZS1nbG93KSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM0LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjIyKSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8ZyBpZD0iaGFsZnRvbmUtb3JiaXQiPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iNzEuOTIiIHI9IjguNzMiIGZpbGw9IiMyREQ0QTgiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzQzRDNBMiIgb3BhY2l0eT0iMC45MzMiLz4KICAgIDxjaXJjbGUgY3g9IjMxOC45NiIgY3k9IjgzLjAyIiByPSI3LjA3IiBmaWxsPSIjNUFEMTlCIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iMzQ4LjA0IiBjeT0iOTYuNTgiIHI9IjUuNzIiIGZpbGw9IiM3MEQwOTUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIxMTQuOTkiIHI9IjQuODQiIGZpbGw9IiM4NkNGOEUiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIxMzcuNjgiIHI9IjQuODQiIGZpbGw9IiM5RENEODgiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIxNjMuOTYiIHI9IjUuNzIiIGZpbGw9IiNCM0NDODEiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiNDOUNCN0IiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyMjQuMDMiIHI9IjguMjYiIGZpbGw9IiNFMEM5NzQiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0NDAuMDgiIGN5PSIyNTYuMDAiIHI9IjguNzMiIGZpbGw9IiNGNkM4NkUiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNGNkJBNjkiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIzMTguOTYiIHI9IjcuMDciIGZpbGw9IiNGNUFENjMiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIzNDguMDQiIHI9IjUuNzIiIGZpbGw9IiNGNTlGNUUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNGNDkyNTkiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNGNDg0NTMiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNDguMDQiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNGMzc3NEUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMTguOTYiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNGMzY5NDkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNGMjVDNDMiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSI0NDAuMDgiIHI9IjguNzMiIGZpbGw9IiNGMjRFM0UiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNFODUwNTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTMuMDQiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNERjUxNjciIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNjMuOTYiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNENTUzN0IiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIxMzcuNjgiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNDQjU0OTAiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIxMTQuOTkiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNDMjU2QTQiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjM0OC4wNCIgcj0iNS43MiIgZmlsbD0iI0I4NTdCOSIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjgzLjAyIiBjeT0iMzE4Ljk2IiByPSI3LjA3IiBmaWxsPSIjQUU1OUNEIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iNzQuNzIiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNBNTVBRTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI3MS45MiIgY3k9IjI1Ni4wMCIgcj0iOC43MyIgZmlsbD0iIzlCNUNGNiIgb3BhY2l0eT0iMC45ODAiLz4KICAgIDxjaXJjbGUgY3g9Ijc0LjcyIiBjeT0iMjI0LjAzIiByPSI4LjI2IiBmaWxsPSIjOEY2OUVEIiBvcGFjaXR5PSIwLjkzMyIvPgogICAgPGNpcmNsZSBjeD0iODMuMDIiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiM4Mzc3RTUiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjE2My45NiIgcj0iNS43MiIgZmlsbD0iIzc2ODREQyIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjExNC45OSIgY3k9IjEzNy42OCIgcj0iNC44NCIgZmlsbD0iIzZBOTFEMyIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjEzNy42OCIgY3k9IjExNC45OSIgcj0iNC44NCIgZmlsbD0iIzVFOUZDQiIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjE2My45NiIgY3k9Ijk2LjU4IiByPSI1LjcyIiBmaWxsPSIjNTJBQ0MyIiBvcGFjaXR5PSIwLjY4MCIvPgogICAgPGNpcmNsZSBjeD0iMTkzLjA0IiBjeT0iODMuMDIiIHI9IjcuMDciIGZpbGw9IiM0NUI5QjkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzM5QzdCMSIgb3BhY2l0eT0iMC45MzMiLz4KICA8L2c+CiAgPGcgaWQ9Im9yYml0YWwtbG9vcCIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxMi45OCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gMjU2LjAwIDEyMy44NCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMzg4LjE2IDI1Ni4wMCIgc3Ryb2tlPSIjMkRENEE4Ii8+CiAgICA8cGF0aCBkPSJNIDM4OC4xNiAyNTYuMDAgQSAxMzIuMTYgMTMyLjE2IDAgMCAxIDI1Ni4wMCAzODguMTYiIHN0cm9rZT0iI0Y2Qzg2RSIvPgogICAgPHBhdGggZD0iTSAyNTYuMDAgMzg4LjE2IEEgMTMyLjE2IDEzMi4xNiAwIDAgMSAxMjMuODQgMjU2LjAwIiBzdHJva2U9IiNGMjRFM0UiLz4KICAgIDxwYXRoIGQ9Ik0gMTIzLjg0IDI1Ni4wMCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMjU2LjAwIDEyMy44NCIgc3Ryb2tlPSIjOUI1Q0Y2Ii8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iODAuMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjI4KSIgc3Ryb2tlLXdpZHRoPSIyLjAiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNyIvPgogIDxnIGlkPSJvcmJpdGFsLW5vZGVzIj4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXBpcyIgY3g9IjI1Ni4wMCIgY3k9IjEyMy44NCIgcj0iMjAuNzciIGZpbGw9IiMwRTBFMTEiIHN0cm9rZT0iI0Y0RTZEMCIgc3Ryb2tlLXdpZHRoPSI1LjE5Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSIxMjMuODQiIHI9IjkuNTUiIGZpbGw9IiMyREQ0QTgiLz4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXVyYS1jb2RlIiBjeD0iMzg4LjE2IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjM4OC4xNiIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iI0Y2Qzg2RSIvPgogICAgPGNpcmNsZSBpZD0ibm9kZS1hdXJhLWhhcm5lc3MiIGN4PSIyNTYuMDAiIGN5PSIzODguMTYiIHI9IjIwLjc3IiBmaWxsPSIjMEUwRTExIiBzdHJva2U9IiNGNEU2RDAiIHN0cm9rZS13aWR0aD0iNS4xOSIvPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iMzg4LjE2IiByPSI5LjU1IiBmaWxsPSIjRjI0RTNFIi8+CiAgICA8Y2lyY2xlIGlkPSJub2RlLW9ic2VydmVyIiBjeD0iMTIzLjg0IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjEyMy44NCIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iIzlCNUNGNiIvPgogIDwvZz4KICA8ZyBpZD0ibW5lbWFpLWNvcmUiPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNC42MyIgZmlsbD0iI0Y0RTZEMCIvPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyOS41MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI0NCwyMzAsMjA4LDAuMzQpIiBzdHJva2Utd2lkdGg9IjIuMCIvPgogIDwvZz4KPC9zdmc+Cg==">
+  <style>
+/* Aura Circle — Canonical CSS Design Tokens (10 Studio Worlds) */
+:root,
+[data-aura-theme="aura-circle"] {
+  --aura-bg: #0B0B0E;
+  --aura-rail: #101015;
+  --aura-card: #15151C;
+  --aura-card-elevated: #1D1D26;
+  --aura-field: #0D0D12;
+  --aura-text: #F7F5F0;
+  --aura-text-sec: #A6A4B0;
+  --aura-dim: #6E6D78;
+  --aura-accent: #F5EFE1;
+  --aura-on-accent: #0E0E11;
+  --aura-border-subtle: rgba(255, 255, 255, 0.10);
+  --aura-border-strong: rgba(245, 239, 225, 0.30);
+  --aura-teal: #2DD4A8;
+  --aura-gold: #F6C86E;
+  --aura-coral: #F24E3E;
+  --aura-violet: #9B5CF6;
+  --aura-stripe-red: #E4312B;
+  --aura-stripe-amber: #F8B91E;
+  --aura-stripe-green: #2FAE4E;
+  --aura-stripe-cyan: #1AA6E0;
+  --aura-font-sans: "Inter", "Adwaita Sans", "Segoe UI", system-ui, sans-serif;
+  --aura-font-mono: "JetBrains Mono", "Cascadia Mono", monospace;
+}
+
+[data-aura-theme="aura-nature"] {
+  --aura-bg: #0F130F;
+  --aura-rail: #141A14;
+  --aura-card: #1B221B;
+  --aura-card-elevated: #232C23;
+  --aura-field: #121612;
+  --aura-text: #EBEEE6;
+  --aura-text-sec: #9DA89B;
+  --aura-dim: #748072;
+  --aura-accent: #A8CC9B;
+  --aura-on-accent: #0F130F;
+  --aura-border-subtle: rgba(220, 240, 215, 0.10);
+  --aura-border-strong: rgba(168, 204, 155, 0.32);
+  --aura-teal: #4DCEA6;
+  --aura-gold: #F2BF4F;
+  --aura-coral: #E8524A;
+  --aura-violet: #9A7AEC;
+}
+
+[data-aura-theme="atelier-paper"] {
+  --aura-bg: #F4EFDD;
+  --aura-rail: #EBE4CE;
+  --aura-card: #FAF7EC;
+  --aura-card-elevated: #E5DEC4;
+  --aura-field: #F0EAD6;
+  --aura-text: #1D1C14;
+  --aura-text-sec: #555243;
+  --aura-dim: #7D7864;
+  --aura-accent: #1D1C14;
+  --aura-on-accent: #FAF7EC;
+  --aura-border-subtle: rgba(29, 28, 20, 0.13);
+  --aura-border-strong: rgba(29, 28, 20, 0.30);
+  --aura-teal: #147A6E;
+  --aura-gold: #9C6B08;
+  --aura-coral: #B82822;
+  --aura-violet: #6D3DB8;
+}
+
+[data-aura-theme="copper-basalt"] {
+  --aura-bg: #101113;
+  --aura-rail: #151619;
+  --aura-card: #1B1D21;
+  --aura-card-elevated: #24262C;
+  --aura-field: #121316;
+  --aura-text: #F4EEE6;
+  --aura-text-sec: #AAA6A0;
+  --aura-dim: #747270;
+  --aura-accent: #E88D56;
+  --aura-on-accent: #140E0A;
+  --aura-border-subtle: rgba(232, 141, 86, 0.13);
+  --aura-border-strong: rgba(232, 141, 86, 0.37);
+  --aura-teal: #3ED6B5;
+  --aura-gold: #F2C97D;
+  --aura-coral: #EB5E55;
+  --aura-violet: #9E8CF2;
+}
+
+[data-aura-theme="kyoto-vermilion"] {
+  --aura-bg: #0E100F;
+  --aura-rail: #141615;
+  --aura-card: #1A1D1B;
+  --aura-card-elevated: #232724;
+  --aura-field: #111312;
+  --aura-text: #F5EAD6;
+  --aura-text-sec: #A6A498;
+  --aura-dim: #73736A;
+  --aura-accent: #F05A47;
+  --aura-on-accent: #FFF8F4;
+  --aura-border-subtle: rgba(245, 234, 214, 0.11);
+  --aura-border-strong: rgba(240, 90, 71, 0.38);
+  --aura-teal: #B9D48B;
+  --aura-gold: #E8B962;
+  --aura-coral: #F05A47;
+  --aura-violet: #C08AD8;
+}
+
+[data-aura-theme="saffron-indigo"] {
+  --aura-bg: #090D1C;
+  --aura-rail: #0E1429;
+  --aura-card: #141C36;
+  --aura-card-elevated: #1C2647;
+  --aura-field: #0B1022;
+  --aura-text: #F3F5FA;
+  --aura-text-sec: #9DA9C8;
+  --aura-dim: #667396;
+  --aura-accent: #F7B538;
+  --aura-on-accent: #11131E;
+  --aura-border-subtle: rgba(140, 175, 255, 0.13);
+  --aura-border-strong: rgba(247, 181, 56, 0.36);
+  --aura-teal: #48D6E8;
+  --aura-gold: #F7B538;
+  --aura-coral: #E85D75;
+  --aura-violet: #A484FF;
+}
+
+[data-aura-theme="porcelain-cobalt"] {
+  --aura-bg: #F2F4F9;
+  --aura-rail: #E8ECF5;
+  --aura-card: #FFFFFF;
+  --aura-card-elevated: #DFE6F4;
+  --aura-field: #EEF1F8;
+  --aura-text: #12182B;
+  --aura-text-sec: #48536E;
+  --aura-dim: #76829C;
+  --aura-accent: #1D4ED8;
+  --aura-on-accent: #FFFFFF;
+  --aura-border-subtle: rgba(18, 24, 43, 0.12);
+  --aura-border-strong: rgba(29, 78, 216, 0.34);
+  --aura-teal: #0E8774;
+  --aura-gold: #B86B10;
+  --aura-coral: #D94B34;
+  --aura-violet: #6D3BD6;
+}
+
+[data-aura-theme="espresso-rose"] {
+  --aura-bg: #14100E;
+  --aura-rail: #1B1513;
+  --aura-card: #231C19;
+  --aura-card-elevated: #2D2420;
+  --aura-field: #171210;
+  --aura-text: #FAF1EC;
+  --aura-text-sec: #B8A69E;
+  --aura-dim: #82726B;
+  --aura-accent: #E8A698;
+  --aura-on-accent: #1A110E;
+  --aura-border-subtle: rgba(232, 166, 152, 0.13);
+  --aura-border-strong: rgba(232, 166, 152, 0.36);
+  --aura-teal: #7FD6B2;
+  --aura-gold: #F3CF7A;
+  --aura-coral: #E8625E;
+  --aura-violet: #C592E8;
+}
+
+[data-aura-theme="arctic-lime"] {
+  --aura-bg: #0D1116;
+  --aura-rail: #12171E;
+  --aura-card: #181F28;
+  --aura-card-elevated: #212A36;
+  --aura-field: #0F141B;
+  --aura-text: #F0F6FC;
+  --aura-text-sec: #98A8BA;
+  --aura-dim: #647486;
+  --aura-accent: #C6F24B;
+  --aura-on-accent: #0E140B;
+  --aura-border-subtle: rgba(200, 225, 255, 0.11);
+  --aura-border-strong: rgba(198, 242, 75, 0.35);
+  --aura-teal: #5ED2F7;
+  --aura-gold: #F7C948;
+  --aura-coral: #F75B65;
+  --aura-violet: #AE84FF;
+}
+
+[data-aura-theme="plum-amber"] {
+  --aura-bg: #120C17;
+  --aura-rail: #18111F;
+  --aura-card: #201729;
+  --aura-card-elevated: #2B1F37;
+  --aura-field: #150E1B;
+  --aura-text: #F8F2FC;
+  --aura-text-sec: #B4A3C4;
+  --aura-dim: #7A698A;
+  --aura-accent: #F6B73C;
+  --aura-on-accent: #18101C;
+  --aura-border-subtle: rgba(246, 183, 60, 0.13);
+  --aura-border-strong: rgba(246, 183, 60, 0.36);
+  --aura-teal: #38DFC4;
+  --aura-gold: #F6B73C;
+  --aura-coral: #F26888;
+  --aura-violet: #C288FF;
+}
+</style>
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#today" aria-label="Aura Relay home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBdXJhIENpcmNsZSBCcmFuZCBNYXJrIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iYWMtY29yZS1nbG93IiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRjI0RTNFIiBzdG9wLW9wYWNpdHk9IjAuMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NiUiIHN0b3AtY29sb3I9IiM5QjVDRjYiIHN0b3Atb3BhY2l0eT0iMC4wNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwRTBFMTEiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICA8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMzYuMCIgZmlsbD0iIzBFMEUxMSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM2LjAiIGZpbGw9InVybCgjYWMtY29yZS1nbG93KSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM0LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjIyKSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8ZyBpZD0iaGFsZnRvbmUtb3JiaXQiPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iNzEuOTIiIHI9IjguNzMiIGZpbGw9IiMyREQ0QTgiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzQzRDNBMiIgb3BhY2l0eT0iMC45MzMiLz4KICAgIDxjaXJjbGUgY3g9IjMxOC45NiIgY3k9IjgzLjAyIiByPSI3LjA3IiBmaWxsPSIjNUFEMTlCIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iMzQ4LjA0IiBjeT0iOTYuNTgiIHI9IjUuNzIiIGZpbGw9IiM3MEQwOTUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIxMTQuOTkiIHI9IjQuODQiIGZpbGw9IiM4NkNGOEUiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIxMzcuNjgiIHI9IjQuODQiIGZpbGw9IiM5RENEODgiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIxNjMuOTYiIHI9IjUuNzIiIGZpbGw9IiNCM0NDODEiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiNDOUNCN0IiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyMjQuMDMiIHI9IjguMjYiIGZpbGw9IiNFMEM5NzQiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0NDAuMDgiIGN5PSIyNTYuMDAiIHI9IjguNzMiIGZpbGw9IiNGNkM4NkUiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNGNkJBNjkiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIzMTguOTYiIHI9IjcuMDciIGZpbGw9IiNGNUFENjMiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIzNDguMDQiIHI9IjUuNzIiIGZpbGw9IiNGNTlGNUUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNGNDkyNTkiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNGNDg0NTMiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNDguMDQiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNGMzc3NEUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMTguOTYiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNGMzY5NDkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNGMjVDNDMiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSI0NDAuMDgiIHI9IjguNzMiIGZpbGw9IiNGMjRFM0UiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNFODUwNTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTMuMDQiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNERjUxNjciIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNjMuOTYiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNENTUzN0IiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIxMzcuNjgiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNDQjU0OTAiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIxMTQuOTkiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNDMjU2QTQiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjM0OC4wNCIgcj0iNS43MiIgZmlsbD0iI0I4NTdCOSIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjgzLjAyIiBjeT0iMzE4Ljk2IiByPSI3LjA3IiBmaWxsPSIjQUU1OUNEIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iNzQuNzIiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNBNTVBRTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI3MS45MiIgY3k9IjI1Ni4wMCIgcj0iOC43MyIgZmlsbD0iIzlCNUNGNiIgb3BhY2l0eT0iMC45ODAiLz4KICAgIDxjaXJjbGUgY3g9Ijc0LjcyIiBjeT0iMjI0LjAzIiByPSI4LjI2IiBmaWxsPSIjOEY2OUVEIiBvcGFjaXR5PSIwLjkzMyIvPgogICAgPGNpcmNsZSBjeD0iODMuMDIiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiM4Mzc3RTUiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjE2My45NiIgcj0iNS43MiIgZmlsbD0iIzc2ODREQyIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjExNC45OSIgY3k9IjEzNy42OCIgcj0iNC44NCIgZmlsbD0iIzZBOTFEMyIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjEzNy42OCIgY3k9IjExNC45OSIgcj0iNC44NCIgZmlsbD0iIzVFOUZDQiIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjE2My45NiIgY3k9Ijk2LjU4IiByPSI1LjcyIiBmaWxsPSIjNTJBQ0MyIiBvcGFjaXR5PSIwLjY4MCIvPgogICAgPGNpcmNsZSBjeD0iMTkzLjA0IiBjeT0iODMuMDIiIHI9IjcuMDciIGZpbGw9IiM0NUI5QjkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzM5QzdCMSIgb3BhY2l0eT0iMC45MzMiLz4KICA8L2c+CiAgPGcgaWQ9Im9yYml0YWwtbG9vcCIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxMi45OCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gMjU2LjAwIDEyMy44NCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMzg4LjE2IDI1Ni4wMCIgc3Ryb2tlPSIjMkRENEE4Ii8+CiAgICA8cGF0aCBkPSJNIDM4OC4xNiAyNTYuMDAgQSAxMzIuMTYgMTMyLjE2IDAgMCAxIDI1Ni4wMCAzODguMTYiIHN0cm9rZT0iI0Y2Qzg2RSIvPgogICAgPHBhdGggZD0iTSAyNTYuMDAgMzg4LjE2IEEgMTMyLjE2IDEzMi4xNiAwIDAgMSAxMjMuODQgMjU2LjAwIiBzdHJva2U9IiNGMjRFM0UiLz4KICAgIDxwYXRoIGQ9Ik0gMTIzLjg0IDI1Ni4wMCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMjU2LjAwIDEyMy44NCIgc3Ryb2tlPSIjOUI1Q0Y2Ii8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iODAuMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjI4KSIgc3Ryb2tlLXdpZHRoPSIyLjAiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNyIvPgogIDxnIGlkPSJvcmJpdGFsLW5vZGVzIj4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXBpcyIgY3g9IjI1Ni4wMCIgY3k9IjEyMy44NCIgcj0iMjAuNzciIGZpbGw9IiMwRTBFMTEiIHN0cm9rZT0iI0Y0RTZEMCIgc3Ryb2tlLXdpZHRoPSI1LjE5Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSIxMjMuODQiIHI9IjkuNTUiIGZpbGw9IiMyREQ0QTgiLz4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXVyYS1jb2RlIiBjeD0iMzg4LjE2IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjM4OC4xNiIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iI0Y2Qzg2RSIvPgogICAgPGNpcmNsZSBpZD0ibm9kZS1hdXJhLWhhcm5lc3MiIGN4PSIyNTYuMDAiIGN5PSIzODguMTYiIHI9IjIwLjc3IiBmaWxsPSIjMEUwRTExIiBzdHJva2U9IiNGNEU2RDAiIHN0cm9rZS13aWR0aD0iNS4xOSIvPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iMzg4LjE2IiByPSI5LjU1IiBmaWxsPSIjRjI0RTNFIi8+CiAgICA8Y2lyY2xlIGlkPSJub2RlLW9ic2VydmVyIiBjeD0iMTIzLjg0IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjEyMy44NCIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iIzlCNUNGNiIvPgogIDwvZz4KICA8ZyBpZD0ibW5lbWFpLWNvcmUiPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNC42MyIgZmlsbD0iI0Y0RTZEMCIvPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyOS41MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI0NCwyMzAsMjA4LDAuMzQpIiBzdHJva2Utd2lkdGg9IjIuMCIvPgogIDwvZz4KPC9zdmc+Cg==" width="32" height="32" alt=""><span>aura relay</span></a>
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="today" aria-current="page"><span class="nav-icon" data-icon="sun"></span>Today</button>
+        <button class="nav-item" data-view="people"><span class="nav-icon" data-icon="people"></span>People</button>
+        <button class="nav-item" data-view="waiting"><span class="nav-icon" data-icon="clock"></span>Waiting for others<span class="nav-count">3</span></button>
+      </nav>
+      <div class="sidebar-bottom"><button class="quiet-button" id="memory-search"><span data-icon="search"></span>Search your memory<kbd>⌘ K</kbd></button><div class="theme-switcher"><p class="eyebrow" id="theme-label">Studio world</p><div class="theme-swatches" role="group" aria-labelledby="theme-label"><button type="button" class="theme-swatch" data-theme-set="aura-circle" style="--sw:#0B0B0E;--swa:#F5EFE1" aria-label="Aura Circle theme" title="Aura Circle — Obsidian · Warm Ivory"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="aura-nature" style="--sw:#0F130F;--swa:#A8CC9B" aria-label="Aura Nature theme" title="Aura Nature — Forest · Botanical Sage"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="copper-basalt" style="--sw:#101113;--swa:#E88D56" aria-label="Copper Basalt theme" title="Copper Basalt — Basalt · Burnished Copper"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="kyoto-vermilion" style="--sw:#0E100F;--swa:#F05A47" aria-label="Kyoto Vermilion theme" title="Kyoto Vermilion — Lacquer · Matcha & Red"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="saffron-indigo" style="--sw:#090D1C;--swa:#F7B538" aria-label="Saffron Indigo theme" title="Saffron Indigo — Indigo · Saffron & Ice"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="espresso-rose" style="--sw:#14100E;--swa:#E8A698" aria-label="Espresso Rose theme" title="Espresso Rose — Umber · Rose Gold"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="arctic-lime" style="--sw:#0D1116;--swa:#C6F24B" aria-label="Arctic Lime theme" title="Arctic Lime — Titanium · Acid Lime"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="plum-amber" style="--sw:#120C17;--swa:#F6B73C" aria-label="Plum Amber theme" title="Plum Amber — Aubergine · Honey Amber"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="porcelain-cobalt" style="--sw:#F2F4F9;--swa:#1D4ED8" aria-label="Porcelain Cobalt theme" title="Porcelain Cobalt — Light · Klein Cobalt"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="atelier-paper" style="--sw:#F4EFDD;--swa:#1D1C14" aria-label="Atelier Paper theme" title="Atelier Paper — Light · Cotton Vellum"><span aria-hidden="true"></span></button></div><p class="theme-current" id="theme-current" aria-live="polite">Aura Circle</p></div><div class="profile"><span class="avatar">DM</span><span><strong>Dušan</strong><small>Personal space</small></span><button class="icon-button" aria-label="Settings" data-toast="Settings will live here."><span data-icon="more"></span></button></div></div>
+    </aside>
+
+    <main class="main-content"><div class="ambient"><canvas id="circle-wave" aria-hidden="true"></canvas></div>
+      <div class="mobile-themes" aria-label="Studio world theme"><span class="eyebrow">Studio world</span><div class="theme-swatches"><button type="button" class="theme-swatch" data-theme-set="aura-circle" style="--sw:#0B0B0E;--swa:#F5EFE1" aria-label="Aura Circle theme" title="Aura Circle — Obsidian · Warm Ivory"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="aura-nature" style="--sw:#0F130F;--swa:#A8CC9B" aria-label="Aura Nature theme" title="Aura Nature — Forest · Botanical Sage"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="copper-basalt" style="--sw:#101113;--swa:#E88D56" aria-label="Copper Basalt theme" title="Copper Basalt — Basalt · Burnished Copper"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="kyoto-vermilion" style="--sw:#0E100F;--swa:#F05A47" aria-label="Kyoto Vermilion theme" title="Kyoto Vermilion — Lacquer · Matcha & Red"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="saffron-indigo" style="--sw:#090D1C;--swa:#F7B538" aria-label="Saffron Indigo theme" title="Saffron Indigo — Indigo · Saffron & Ice"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="espresso-rose" style="--sw:#14100E;--swa:#E8A698" aria-label="Espresso Rose theme" title="Espresso Rose — Umber · Rose Gold"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="arctic-lime" style="--sw:#0D1116;--swa:#C6F24B" aria-label="Arctic Lime theme" title="Arctic Lime — Titanium · Acid Lime"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="plum-amber" style="--sw:#120C17;--swa:#F6B73C" aria-label="Plum Amber theme" title="Plum Amber — Aubergine · Honey Amber"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="porcelain-cobalt" style="--sw:#F2F4F9;--swa:#1D4ED8" aria-label="Porcelain Cobalt theme" title="Porcelain Cobalt — Light · Klein Cobalt"><span aria-hidden="true"></span></button><button type="button" class="theme-swatch" data-theme-set="atelier-paper" style="--sw:#F4EFDD;--swa:#1D1C14" aria-label="Atelier Paper theme" title="Atelier Paper — Light · Cotton Vellum"><span aria-hidden="true"></span></button></div></div>
+    <header class="topbar"><a class="mobile-brand" href="#today"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBdXJhIENpcmNsZSBCcmFuZCBNYXJrIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iYWMtY29yZS1nbG93IiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRjI0RTNFIiBzdG9wLW9wYWNpdHk9IjAuMTYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1NiUiIHN0b3AtY29sb3I9IiM5QjVDRjYiIHN0b3Atb3BhY2l0eT0iMC4wNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwRTBFMTEiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICA8L2RlZnM+CiAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyMzYuMCIgZmlsbD0iIzBFMEUxMSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM2LjAiIGZpbGw9InVybCgjYWMtY29yZS1nbG93KSIvPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iMjM0LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjIyKSIgc3Ryb2tlLXdpZHRoPSIyLjQiLz4KICA8ZyBpZD0iaGFsZnRvbmUtb3JiaXQiPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iNzEuOTIiIHI9IjguNzMiIGZpbGw9IiMyREQ0QTgiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzQzRDNBMiIgb3BhY2l0eT0iMC45MzMiLz4KICAgIDxjaXJjbGUgY3g9IjMxOC45NiIgY3k9IjgzLjAyIiByPSI3LjA3IiBmaWxsPSIjNUFEMTlCIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iMzQ4LjA0IiBjeT0iOTYuNTgiIHI9IjUuNzIiIGZpbGw9IiM3MEQwOTUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIxMTQuOTkiIHI9IjQuODQiIGZpbGw9IiM4NkNGOEUiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIxMzcuNjgiIHI9IjQuODQiIGZpbGw9IiM5RENEODgiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIxNjMuOTYiIHI9IjUuNzIiIGZpbGw9IiNCM0NDODEiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiNDOUNCN0IiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyMjQuMDMiIHI9IjguMjYiIGZpbGw9IiNFMEM5NzQiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0NDAuMDgiIGN5PSIyNTYuMDAiIHI9IjguNzMiIGZpbGw9IiNGNkM4NkUiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSI0MzcuMjgiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNGNkJBNjkiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI0MjguOTgiIGN5PSIzMTguOTYiIHI9IjcuMDciIGZpbGw9IiNGNUFENjMiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MTUuNDIiIGN5PSIzNDguMDQiIHI9IjUuNzIiIGZpbGw9IiNGNTlGNUUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTcuMDEiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNGNDkyNTkiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNzQuMzIiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNGNDg0NTMiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNDguMDQiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNGMzc3NEUiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMTguOTYiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNGMzY5NDkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyODcuOTciIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNGMjVDNDMiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSI0NDAuMDgiIHI9IjguNzMiIGZpbGw9IiNGMjRFM0UiIG9wYWNpdHk9IjAuOTgwIi8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI0MzcuMjgiIHI9IjguMjYiIGZpbGw9IiNFODUwNTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSIxOTMuMDQiIGN5PSI0MjguOTgiIHI9IjcuMDciIGZpbGw9IiNERjUxNjciIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIxNjMuOTYiIGN5PSI0MTUuNDIiIHI9IjUuNzIiIGZpbGw9IiNENTUzN0IiIG9wYWNpdHk9IjAuNjgwIi8+CiAgICA8Y2lyY2xlIGN4PSIxMzcuNjgiIGN5PSIzOTcuMDEiIHI9IjQuODQiIGZpbGw9IiNDQjU0OTAiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSIxMTQuOTkiIGN5PSIzNzQuMzIiIHI9IjQuODQiIGZpbGw9IiNDMjU2QTQiIG9wYWNpdHk9IjAuNTkyIi8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjM0OC4wNCIgcj0iNS43MiIgZmlsbD0iI0I4NTdCOSIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjgzLjAyIiBjeT0iMzE4Ljk2IiByPSI3LjA3IiBmaWxsPSIjQUU1OUNEIiBvcGFjaXR5PSIwLjgxNSIvPgogICAgPGNpcmNsZSBjeD0iNzQuNzIiIGN5PSIyODcuOTciIHI9IjguMjYiIGZpbGw9IiNBNTVBRTIiIG9wYWNpdHk9IjAuOTMzIi8+CiAgICA8Y2lyY2xlIGN4PSI3MS45MiIgY3k9IjI1Ni4wMCIgcj0iOC43MyIgZmlsbD0iIzlCNUNGNiIgb3BhY2l0eT0iMC45ODAiLz4KICAgIDxjaXJjbGUgY3g9Ijc0LjcyIiBjeT0iMjI0LjAzIiByPSI4LjI2IiBmaWxsPSIjOEY2OUVEIiBvcGFjaXR5PSIwLjkzMyIvPgogICAgPGNpcmNsZSBjeD0iODMuMDIiIGN5PSIxOTMuMDQiIHI9IjcuMDciIGZpbGw9IiM4Mzc3RTUiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSI5Ni41OCIgY3k9IjE2My45NiIgcj0iNS43MiIgZmlsbD0iIzc2ODREQyIgb3BhY2l0eT0iMC42ODAiLz4KICAgIDxjaXJjbGUgY3g9IjExNC45OSIgY3k9IjEzNy42OCIgcj0iNC44NCIgZmlsbD0iIzZBOTFEMyIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjEzNy42OCIgY3k9IjExNC45OSIgcj0iNC44NCIgZmlsbD0iIzVFOUZDQiIgb3BhY2l0eT0iMC41OTIiLz4KICAgIDxjaXJjbGUgY3g9IjE2My45NiIgY3k9Ijk2LjU4IiByPSI1LjcyIiBmaWxsPSIjNTJBQ0MyIiBvcGFjaXR5PSIwLjY4MCIvPgogICAgPGNpcmNsZSBjeD0iMTkzLjA0IiBjeT0iODMuMDIiIHI9IjcuMDciIGZpbGw9IiM0NUI5QjkiIG9wYWNpdHk9IjAuODE1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMjQuMDMiIGN5PSI3NC43MiIgcj0iOC4yNiIgZmlsbD0iIzM5QzdCMSIgb3BhY2l0eT0iMC45MzMiLz4KICA8L2c+CiAgPGcgaWQ9Im9yYml0YWwtbG9vcCIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxMi45OCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gMjU2LjAwIDEyMy44NCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMzg4LjE2IDI1Ni4wMCIgc3Ryb2tlPSIjMkRENEE4Ii8+CiAgICA8cGF0aCBkPSJNIDM4OC4xNiAyNTYuMDAgQSAxMzIuMTYgMTMyLjE2IDAgMCAxIDI1Ni4wMCAzODguMTYiIHN0cm9rZT0iI0Y2Qzg2RSIvPgogICAgPHBhdGggZD0iTSAyNTYuMDAgMzg4LjE2IEEgMTMyLjE2IDEzMi4xNiAwIDAgMSAxMjMuODQgMjU2LjAwIiBzdHJva2U9IiNGMjRFM0UiLz4KICAgIDxwYXRoIGQ9Ik0gMTIzLjg0IDI1Ni4wMCBBIDEzMi4xNiAxMzIuMTYgMCAwIDEgMjU2LjAwIDEyMy44NCIgc3Ryb2tlPSIjOUI1Q0Y2Ii8+CiAgPC9nPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI1NiIgcj0iODAuMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNDUsMjM5LDIyNSwwLjI4KSIgc3Ryb2tlLXdpZHRoPSIyLjAiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNyIvPgogIDxnIGlkPSJvcmJpdGFsLW5vZGVzIj4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXBpcyIgY3g9IjI1Ni4wMCIgY3k9IjEyMy44NCIgcj0iMjAuNzciIGZpbGw9IiMwRTBFMTEiIHN0cm9rZT0iI0Y0RTZEMCIgc3Ryb2tlLXdpZHRoPSI1LjE5Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNTYuMDAiIGN5PSIxMjMuODQiIHI9IjkuNTUiIGZpbGw9IiMyREQ0QTgiLz4KICAgIDxjaXJjbGUgaWQ9Im5vZGUtYXVyYS1jb2RlIiBjeD0iMzg4LjE2IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjM4OC4xNiIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iI0Y2Qzg2RSIvPgogICAgPGNpcmNsZSBpZD0ibm9kZS1hdXJhLWhhcm5lc3MiIGN4PSIyNTYuMDAiIGN5PSIzODguMTYiIHI9IjIwLjc3IiBmaWxsPSIjMEUwRTExIiBzdHJva2U9IiNGNEU2RDAiIHN0cm9rZS13aWR0aD0iNS4xOSIvPgogICAgPGNpcmNsZSBjeD0iMjU2LjAwIiBjeT0iMzg4LjE2IiByPSI5LjU1IiBmaWxsPSIjRjI0RTNFIi8+CiAgICA8Y2lyY2xlIGlkPSJub2RlLW9ic2VydmVyIiBjeD0iMTIzLjg0IiBjeT0iMjU2LjAwIiByPSIyMC43NyIgZmlsbD0iIzBFMEUxMSIgc3Ryb2tlPSIjRjRFNkQwIiBzdHJva2Utd2lkdGg9IjUuMTkiLz4KICAgIDxjaXJjbGUgY3g9IjEyMy44NCIgY3k9IjI1Ni4wMCIgcj0iOS41NSIgZmlsbD0iIzlCNUNGNiIvPgogIDwvZz4KICA8ZyBpZD0ibW5lbWFpLWNvcmUiPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIxNC42MyIgZmlsbD0iI0Y0RTZEMCIvPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjU2IiByPSIyOS41MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI0NCwyMzAsMjA4LDAuMzQpIiBzdHJva2Utd2lkdGg9IjIuMCIvPgogIDwvZz4KPC9zdmc+Cg==" width="32" height="32" alt="">aura relay</a><span class="private-label"><span data-icon="lock"></span>Your private memory</span><button class="search-button" id="search-button" aria-label="Search commitments"><span data-icon="search"></span><span>Ask your memory…</span><kbd>⌘ K</kbd></button><button class="avatar mobile-avatar" aria-label="Your profile">DM</button></header>
+      <div class="content-wrap">
+        <section id="today-view" class="view active" aria-labelledby="today-title">
+          <div class="greeting"><div><p class="eyebrow" id="date-label"></p><h1 id="today-title">Good morning, Dušan.</h1><p class="subtitle">Your daily memory workspace.</p></div><button id="wave-control" class="quiet-button">Pause background</button></div>
+          <div class="daily-grid"><div class="daily-tools"><section class="focus-card" aria-labelledby="focus-title"><div class="focus-top"><span class="focus-label"><span></span>YOUR FOCUS</span><span class="gentle-label">One thing at a time</span></div><h2 id="focus-title">Review William’s proposal</h2><p>You promised to share your thoughts today.</p><div class="focus-bottom"><button class="primary-button" id="complete-focus"><span data-icon="check"></span>Mark as done</button><button class="text-button" data-person="William Wong">View context <span aria-hidden="true">↗</span></button></div></section>
+          <section class="quick-panel"><p class="eyebrow">CAPTURE STUDIO</p><h2>Add a memory</h2><div class="quick-actions"><button type="button" data-quick="write">Note</button><button type="button" data-quick="voice">Voice</button><button type="button" data-quick="image">Photo</button><button type="button" data-quick="video">Video</button><button type="button" data-quick="draw">Handwriting</button></div></section></div><section class="daily-queue"><div class="section-heading"><h2>Coming up</h2><span id="commitment-count">3 commitments</span></div>
+          <div id="commitment-list" class="commitment-list"></div>
+          <button class="show-completed" id="show-completed" hidden>Show completed <span>↓</span></button>
+          </section></div>
+        </section>
+
+        <section id="people-view" class="view" aria-labelledby="people-title" hidden><div class="page-heading"><p class="eyebrow">YOUR RELATIONSHIPS</p><h1 id="people-title">People, not pipelines.</h1><p class="subtitle">Every conversation, every promise, in one place.</p></div><div id="people-list" class="people-list"></div></section>
+        <section id="waiting-view" class="view" aria-labelledby="waiting-title" hidden><div class="page-heading"><p class="eyebrow">NOT YOURS TO CHASE—YET</p><h1 id="waiting-title">Waiting for others.</h1><p class="subtitle">Let Relay hold the thread. You can let it go.</p></div><div id="waiting-list" class="commitment-list"></div></section>
+      </div>
+    <div class="statusbar" role="contentinfo"><span class="status-dot" aria-hidden="true"></span><span id="status-theme">Aura Circle</span><span class="status-sep" aria-hidden="true">·</span><span>Local memory</span><span class="status-sep" aria-hidden="true">·</span><span id="status-count">—</span><span class="status-spacer"></span><span class="status-right">Aura Relay</span></div></main>
+
+    <button class="capture-fab" id="capture-button"><span data-icon="mic"></span><span>Capture a thought</span><kbd>R</kbd></button>
+    <nav class="mobile-nav" aria-label="Mobile navigation"><button class="active" data-view="today"><span data-icon="sun"></span>Today</button><button data-view="people"><span data-icon="people"></span>People</button><button class="mobile-capture" id="mobile-capture" aria-label="Capture a thought"><span data-icon="mic"></span></button><button data-view="waiting"><span data-icon="clock"></span>Waiting</button><button id="mobile-search"><span data-icon="search"></span>Search</button></nav>
+  </div>
+
+  <dialog id="capture-dialog" class="capture-dialog"><div class="dialog-top"><span class="eyebrow">A THOUGHT WORTH KEEPING</span><button class="icon-button close-dialog" aria-label="Close capture"><span data-icon="close"></span></button></div><div class="capture-stage"><h2 id="capture-title">Bring it all in.</h2><p id="capture-description">A voice note, a scribble, a photo or a conversation.<br>Review suggested commitments before saving.</p></div><div class="capture-methods" role="group" aria-label="Capture method"><button data-mode="voice"><span>♩</span>Voice</button><button data-mode="write"><span>✎</span>Note</button><button data-mode="draw"><span>⌁</span>Handwrite</button><button data-mode="audio"><span>◉</span>Audio</button><button data-mode="video"><span>▣</span>Video</button><button data-mode="image"><span>▧</span>Photo</button></div><div id="capture-workspace" class="capture-workspace"><label for="capture-text" id="capture-label">Write whatever is on your mind</label><textarea id="capture-text" rows="4" placeholder="“William said he’d send the proposal Friday, and I promised to review it Monday…”"></textarea><div id="canvas-wrap" hidden><canvas id="handwriting" width="900" height="360" aria-label="Handwriting canvas"></canvas><div class="canvas-actions"><span>Draw with a mouse, finger or stylus</span><button class="text-button" id="clear-canvas">Clear</button></div></div><video id="camera-preview" muted playsinline hidden></video><div id="media-status" class="media-status" hidden></div></div><input id="media-file" type="file" hidden><div class="dialog-actions"><span class="capture-privacy">AI review · original stays yours</span><button class="secondary-button close-dialog">Cancel</button><button class="primary-button" id="media-action" hidden>Start recording</button><button class="primary-button" id="extract-button">Understand with AI <span>→</span></button></div></dialog>
+  <dialog id="review-dialog" class="review-dialog"><div class="dialog-top"><div><span class="eyebrow">RELAY UNDERSTOOD</span><h2>Here’s what I found.</h2></div><button class="icon-button close-review" aria-label="Close review"><span data-icon="close"></span></button></div><p class="dialog-description">Review the summary and commitments before adding them to your memory.</p><div id="ai-summary" class="ai-summary"></div><div id="attachment-preview"></div><div id="extracted-commitments"></div><div class="source-quote"><span data-icon="quote"></span><p id="source-text"></p></div><div class="dialog-actions"><button class="secondary-button close-review">Back</button><button class="primary-button" id="save-commitments"><span data-icon="check"></span>Save to memory</button></div></dialog>
+
+  <dialog id="person-dialog" class="person-dialog"><div id="person-details"></div></dialog>
+  <dialog id="search-dialog" class="search-dialog"><div class="search-input-row"><span data-icon="search"></span><input id="memory-input" type="search" placeholder="Ask your memory anything…" aria-label="Search your memory" autocomplete="off"><button class="icon-button close-search" aria-label="Close search"><span data-icon="close"></span></button></div><div id="search-results" class="search-results"><p class="search-hint">TRY ASKING</p><button data-query="William">What did I promise William?</button><button data-query="waiting">What am I waiting for?</button><button data-query="today">What needs my attention today?</button></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=3"></script>
+</body>
+</html>
